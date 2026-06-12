@@ -1,0 +1,294 @@
+AMNESIA HAZE - E-commerce Platform v2.0
+
+Application e-commerce moderne avec Streetwear, Luxe, Sport, Casual, Vintage et Eco-friendly collections.
+
+
+🚀 Fonctionnalités
+
+✅ Boutique Avancée
+
+
+
+12 produits avec catégories de production
+
+Système de recherche intelligent
+
+Filtres multi-critères (production, prix, tri)
+
+Avis clients (5 étoiles)
+
+
+✅ Panier & Paiement
+
+
+
+Panier en temps réel
+
+Codes promo (WELCOME10, HAZE20, VIP30)
+
+Calcul automatique des réductions
+
+Moyens de paiement multiples
+
+
+✅ Compte Utilisateur
+
+
+
+Inscription/Connexion
+
+Profil utilisateur
+
+Historique commandes
+
+Liste de favoris
+
+
+✅ Dashboard Admin
+
+
+
+Statistiques en temps réel
+
+Gestion des produits
+
+Gestion des commandes
+
+Tableau complet des ventes
+
+
+✅ Responsive Design
+
+
+
+Mobile-first
+
+Optimisé pour tous les écrans
+
+Navigation intuitive
+
+
+
+📦 Installation
+
+1. Cloner le repository (ou créer un nouveau projet)
+
+# Créer un nouveau projet React
+npx create-react-app amnesia-haze
+cd amnesia-haze
+
+2. Installer les dépendances
+
+npm install lucide-react
+
+3. Copier les fichiers du projet
+
+projet/
+├── public/
+│   └── index.html
+├── src/
+│   ├── index.js
+│   ├── index.css
+│   ├── App.js
+│   ├── App.css
+│   └── AmnesiaHazeV2.jsx (le composant principal)
+├── package.json
+├── .gitignore
+└── README.md
+
+4. Tester localement
+
+npm start
+
+L'app s'ouvrira sur http://localhost:3000
+
+
+
+🌐 Déployer sur Vercel
+
+Option 1: Via GitHub (Recommandée)
+
+Étape 1: Initialiser Git
+
+git init
+git add .
+git commit -m "Initial commit: AMNESIA HAZE v2"
+
+Étape 2: Créer un repository GitHub
+
+
+Aller sur GitHub.com
+
+Créer un repository amnesia-haze
+
+Copier les commandes et exécuter:
+
+
+git branch -M main
+git remote add origin https://github.com/VOTRE_USERNAME/amnesia-haze.git
+git push -u origin main
+
+Étape 3: Déployer sur Vercel
+
+
+Aller sur Vercel.com
+
+Cliquer sur "New Project"
+
+Importer votre repository GitHub
+
+Configuration par défaut (Vercel détecte React automatiquement)
+
+Cliquer sur "Deploy"
+
+
+✅ Votre site est en ligne ! Vous recevrez une URL comme:
+
+
+https://amnesia-haze.vercel.app
+
+
+Option 2: Direct avec Vercel CLI
+
+# Installer Vercel CLI
+npm i -g vercel
+
+# Déployer
+vercel
+
+# Suivre les instructions (email, password, etc.)
+
+
+🎯 Configuration Vercel (optionnel)
+
+Créer un fichier vercel.json à la racine:
+
+
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "build",
+  "env": {
+    "REACT_APP_NAME": "AMNESIA HAZE"
+  }
+}
+
+
+📝 Utilisation
+
+Compte Admin
+
+
+Accès: Bouton "DASHBOARD" en haut à droite
+
+Aucune authentification requise (à ajouter en production)
+
+
+Codes Promo de Test
+
+
+WELCOME10 → 10% de réduction
+
+HAZE20 → 20% réduction (Luxe)
+
+VIP30 → 30% réduction
+
+
+Comptes de Test
+
+
+Cliquer sur "Mon Compte"
+
+"S'inscrire" ou "Se connecter" (pas d'authentification réelle)
+
+Données sauvegardées en session
+
+
+
+🔐 À Implémenter pour Production
+
+
+ Backend Node.js/Express
+
+ Base de données MongoDB/PostgreSQL
+
+ Authentification JWT
+
+ Paiement réel (Stripe/PayPal)
+
+ Email automatique
+
+ Notifications
+
+ Analytics
+
+ SEO/Sitemap
+
+
+
+🛠️ Technologie
+
+
+React 18 - Interface utilisateur
+
+Tailwind CSS - Styles (intégrés dans les composants)
+
+Lucide React - Icônes
+
+Vercel - Hébergement
+
+
+
+📱 Responsive Design
+
+
+✅ Mobile (< 640px)
+
+✅ Tablet (640px - 1024px)
+
+✅ Desktop (> 1024px)
+
+
+
+📧 Support
+
+Pour toute question sur le déploiement:
+
+
+
+Vercel Docs
+
+React Docs
+
+Create React App
+
+
+
+📄 License
+
+MIT License - Libre d'utilisation
+
+
+
+🎉 Résumé Rapide
+
+# 1. Clone/Create
+npx create-react-app amnesia-haze && cd amnesia-haze
+
+# 2. Dependencies
+npm install lucide-react
+
+# 3. Copy files
+# (Copier tous les fichiers du projet)
+
+# 4. Test local
+npm start
+
+# 5. Deploy
+git init && git add . && git commit -m "AMNESIA HAZE"
+# Pousser sur GitHub, puis déployer via Vercel
+
+# 6. ✅ Live !
+# URL générée: https://amnesia-haze.vercel.app
+
+
+Made with ❤️ for AMNESIA HAZE
