@@ -1,0 +1,11 @@
+import React from "react";
+import AmnesiaHazeV2 from "./AmnesiaHazeV2";
+import "./App.css";
+
+function App() {
+  return (
+    <div className="App"> <AmnesiaHazeV2 /> </div>
+  );
+}
+
+export default App;
